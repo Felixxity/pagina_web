@@ -1,0 +1,172 @@
+head:
+  title: "Isabella Guerra Portfolio"
+
+# showcase
+showcase:
+  enable: true
+  title: "Hola, soy Isabella Guerra."
+  subtitle: "Estudiante Ing. Sistemas"
+  description: "Estudiante de Ingeniería de Sistemas con conocimientos en Python, C++, Java y HTML. Apasionada por la tecnología y en constante aprendizaje para crear proyectos innovadores."
+  image:
+    x: "img/showcase/giphy.gif"
+    _2x: "img/showcase/giphy.gif"
+  imageMobile:
+    x: "img/showcase/giphy.gif"
+    _2x: "img/showcase/giphy.gif"
+
+  button:
+    icon: "icon-mail-fill"
+    btnText: "Contacta a Isabella"
+    URL: "igguerra@unimagdalena.edu.co"
+
+  socialLinks:
+    - icon: "github"
+      URL: "https://github.com/Felixxity"
+
+    - icon: "instagram"
+      URL: "https://www.instagram.com/__grbelle"
+
+# about
+about:
+  enable: true
+  title: "Sobre mi"
+  content: 
+    <p class="lead">
+    <strong>Me apasiona crear a partir del código.</strong> Como estudiante de Ingeniería de Sistemas en la Universidad del Magdalena, disfruto transformar ideas en diseños y soluciones digitales que mezclan creatividad con lógica. Para mí, programar no solo es resolver problemas, sino también dar vida a proyectos que pueden tener un impacto real.  
+    </p>
+    <p class="lead">
+    <strong>Mi enfoque</strong> está en aprender y mejorar mis habilidades en la construcción de programas con diseños funcionales. Me gusta experimentar con diferentes lenguajes y herramientas, siempre buscando mejorar la manera en que interactuamos con la tecnología. 
+    </p>
+    <p class="lead>"
+    <strong>Cuando no estoy frente a la computadora,</strong> me encanta leer, dibujar y encontrar inspiración en el arte y las historias. También valoro el tiempo con mi familia, amigos y pareja, ya que me ayudan a mantener un equilibrio entre la tecnología y la vida personal. Creo que la combinación entre la imaginación, la técnica y las relaciones humanas es lo que hace que cada proyecto tenga un toque único.
+    </p>
+  button:
+    icon: "icon-smile-fill"
+    btnText: "About Me"
+    URL: "https://www.linkedin.com"
+  image:
+    x: "img/who-am-i/about-presentation.jpg"
+    _2x: "img/who-am-i/about-presentation.jpg"
+
+# experience
+experience:
+  enable: true
+  title: "Experiencia"
+  description: "Como estudiante, he trabajado en proyectos académicos que fortalecen mis conocimientos en programación, bases de datos y desarrollo web. He desarrollado aplicaciones básicas en Java, Python y C++, además de páginas web con HTML y CSS, combinando lógica con diseño. Adicionalmente, he dictado clases particulares de asignaturas como inglés y cálculo, lo que me ha permitido desarrollar habilidades de comunicación, paciencia y enseñanza, así como reforzar mis conocimientos a través del acompañamiento a otros estudiantes."
+  button:
+    icon: "icon-linkedin-fill"
+    btnText: "Linkedin"
+    URL: "https://www.linkedin.com/"
+    
+
+  items:
+    - title: "Monitora de Lengua Extranjera(Inglés)"
+      company: "Ciudadela Educativa Cooedumag"
+      duration: "Aug 2022 - Jul 2023"
+
+    - title: "Desarrolladora de Aplicaciones en Java"
+      company: "Proyectos académicos y personales"
+      duration: "2024 - 2025"
+
+    - title: "Voluntaria en proyectos de clases particulares"
+      company: "Autónomo"
+      duration: "2023 - Actualidad"
+
+# education
+education:
+  enable: true
+  title: "Educación"
+  items:
+    - university: "Universidad del Magdalena"
+      year: "2024 - Actualidad"
+      degree: "Pregrado Ingeniería de sistemas"
+
+    - university: "Ciudadela Educativa Cooedumag"
+      year: "2018 - 2023"
+      degree: "Bachiller Académico - Economía Solidaria"
+      
+    - university: "Inglés B2"
+      year: "Idioma Extranjero"
+      degree: "Certificate by British Council(Aptis)"
+
+
+
+# Client & Work
+client_and_work:
+  title: "Portafolio"
+  enable: true
+  
+  enable_clients: false
+  clients:
+    - logo:
+        x: "img/clients/asgardia.png"
+        _2x: "img/clients/asgardia@2x.png"
+      alt: "Asgardia"
+
+    - logo:
+        x: "img/clients/earth-2.png"
+        _2x: "img/clients/earth-2@2x.png"
+      alt: "Earth 2.0"
+
+    - logo:
+        x: "img/clients/goldline.png"
+        _2x: "img/clients/goldline@2x.png"
+      alt: "Goldline"
+
+    - logo:
+        x: "img/clients/kanba.png"
+        _2x: "img/clients/kanba@2x.png"
+      alt: "Kanba"
+
+    - logo:
+        x: "img/clients/zoo-tv.png"
+        _2x: "img/clients/zoo-tv@2x.png"
+      alt: "Zoo"
+
+    - logo:
+        x: "img/clients/ztos.png"
+        _2x: "img/clients/ztos@2x.png"
+      alt: "Ztos"
+
+  works:
+    - title: "Análisis de la cobertura de agua potable en el Magdalena: retos y oportunidades"
+      description: "Este proyecto presenta un análisis estadístico sobre la cobertura de agua potable en varios municipios del departamento del Magdalena. A través de datos ficticios, se busca evidenciar las brechas existentes en el acceso a este recurso vital, resaltando las desigualdades territoriales y la necesidad de políticas públicas que garanticen un suministro más equitativo. El documento incluye estadísticas descriptivas y representaciones gráficas que permiten comprender de manera clara la magnitud del problema, sirviendo como base para la reflexión y la toma de decisiones."
+      button:
+        icon: "icon-arrow-right"
+        btnText: "Mirar documento"
+        URL: "https://github.com/Felixxity/proyecto/blob/main/analisis_magdalena_completo.pdf"
+      image:
+        x: "img/works/potable.png"
+        _2x: "img/works/potable.png"
+      is_even: true
+
+    
+
+# contact
+contact:
+  enable: true
+  title: "Contactar a Isabella"
+    
+  image:
+    x: "img/who-am-i/img-presentation.jpg"
+    _2x: "img/who-am-i/img-presentation.jpg"
+    
+  button:
+    icon: "icon-mail-fill"
+    btnText: "Envía un mensaje"
+    btnAction: 'mailto:iguerra@unimagdalena.edu.co'
+    
+  phone:
+    title: "Número de Teléfono"
+    number: "3023004959"
+  email:
+    title: "Email"
+    email: '<a href="mailto:igguerra@unimagdalena.edu.co">igguerra@unimagdalena.edu.co.com</a>'
+
+# newsletter
+newsletter:
+  enable: false
+  title: "Newsletter subscription"
+  success_message: "Successfully subscribed"
+  error_message: "Error while subscribing."
+  note: "We'll never share your email with anyone else."
